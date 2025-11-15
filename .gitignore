@@ -1,3 +1,6 @@
+# -------------------------
+# LOG FILES
+# -------------------------
 logs
 *.log
 npm-debug.log*
@@ -6,18 +9,58 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# -------------------------
+# NODE / FRONTEND
+# -------------------------
+node_modules/
+dist/
+dist-ssr/
 *.local
 
+# Vite
+.vite/
+
+# Production files
+build/
+
+# -------------------------
+# PYTHON / BACKEND
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# Python config
+*.egg-info/
+*.egg
+
+# -------------------------
+# ENVIRONMENT FILES
+# -------------------------
+.env
+.env.local
+.env.*.local
+
+# -------------------------
+# IDE / OS FILES
+# -------------------------
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
-.env
+
+# -------------------------
+# MISC
+# -------------------------
+# local secrets
+secrets.json
