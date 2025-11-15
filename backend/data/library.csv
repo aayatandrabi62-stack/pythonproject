@@ -1,0 +1,4 @@
+id,title,author,isbn,category,copies,available
+1,Introduction to Algorithms,Cormen,9780262033848,Computer Science,5,3
+2,Digital Design,Morris Mano,9780132774208,Electronics,4,2
+3,Marketing Management,Philip Kotler,9780136009986,Business,6,4

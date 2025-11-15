@@ -1,0 +1,4 @@
+id,student_id,company,position,package,date
+1,1,Google,Software Engineer,120000,2023-12-15
+2,2,Tesla,Electrical Engineer,95000,2023-11-20
+3,4,Microsoft,Software Developer,110000,2023-12-10

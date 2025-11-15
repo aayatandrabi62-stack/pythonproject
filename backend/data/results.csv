@@ -1,0 +1,5 @@
+id,student_id,course_code,course_name,grade,credits,semester
+1,1,CS301,Data Structures,A,4,Fall 2023
+2,1,CS302,Operating Systems,A-,4,Fall 2023
+3,2,EE201,Circuit Theory,B+,3,Fall 2023
+4,3,BA101,Business Fundamentals,A,3,Fall 2023

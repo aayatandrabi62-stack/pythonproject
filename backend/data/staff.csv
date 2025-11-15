@@ -1,0 +1,5 @@
+id,name,email,department,position,salary,hire_date
+1,Dr. Sarah Johnson,sarah.j@university.edu,Computer Science,Professor,95000,2015-08-15
+2,Dr. Michael Chen,michael.c@university.edu,Electrical Engineering,Associate Professor,85000,2017-01-10
+3,Dr. Emily Roberts,emily.r@university.edu,Business Administration,Professor,92000,2014-09-01
+4,John Smith,john.s@university.edu,Computer Science,Assistant Professor,75000,2020-08-20

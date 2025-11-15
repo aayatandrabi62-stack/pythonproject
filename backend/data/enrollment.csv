@@ -1,0 +1,5 @@
+id,student_id,course_code,semester,year,status
+1,1,CS401,Spring,2024,Enrolled
+2,1,CS402,Spring,2024,Enrolled
+3,2,EE301,Spring,2024,Enrolled
+4,3,BA201,Spring,2024,Enrolled
