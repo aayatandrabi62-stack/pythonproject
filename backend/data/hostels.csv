@@ -1,4 +1,4 @@
-id,name,capacity,occupied,warden,type
-1,North Hall,200,180,Mr. James Anderson,Boys
-2,South Hall,180,165,Ms. Patricia Lee,Girls
-3,East Wing,150,140,Mr. Robert Taylor,Boys
+id,name,year_of_establishment,students_residing,contact_email,contact_phone
+1,Boys Hostel,2008,120,boys.hostel@uok.edu.in,+91-9876543210
+2,Girls Hostel,2012,140,girls.hostel@uok.edu.in,+91-9876501234
+3,Research Scholars Hostel,2018,45,rs.hostel@uok.edu.in,+91-7006123456

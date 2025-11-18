@@ -1,5 +1,6 @@
-id,name,email,department,position,salary,hire_date
-1,Dr. Sarah Johnson,sarah.j@university.edu,Computer Science,Professor,95000,2015-08-15
-2,Dr. Michael Chen,michael.c@university.edu,Electrical Engineering,Associate Professor,85000,2017-01-10
-3,Dr. Emily Roberts,emily.r@university.edu,Business Administration,Professor,92000,2014-09-01
-4,John Smith,john.s@university.edu,Computer Science,Assistant Professor,75000,2020-08-20
+id,name,gender,designation,department,salary,contract_type,hire_date
+1,John Doe,Male,Senior Assistant,Administration,30000,Permanent,2020-05-12
+2,Jane Smith,Female,Junior Assistant,Library,25000,Contractual,2022-01-18
+3,Dr. Aadil,Male,Assistant Professor,CSE,70000,Permanent,2017-08-25
+4,Sara Qadri,Female,Laboratory Assistant,Physics,28000,Permanent,2021-10-10
+5,Riyaz Ahmad,Male,Clerk,Accounts,24000,Contractual,2023-03-01

@@ -1,3 +1,4 @@
+
 export interface Department {
   id: number;
   name: string;
@@ -93,6 +94,8 @@ export interface Enrollment {
 }
 
 export type ModuleType =
+  |'home' 
+  | 'explore'
   | 'departments'
   | 'staff'
   | 'students'
@@ -103,3 +106,4 @@ export type ModuleType =
   | 'placement'
   | 'scholarships'
   | 'enrollment';
+  

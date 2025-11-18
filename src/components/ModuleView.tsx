@@ -5,6 +5,11 @@ import { api } from '../services/api';
 import DataTable from './DataTable';
 import Modal from './Modal';
 import RecordForm from './RecordForm';
+import HomePage from "./home/HomePage";
+import ExplorePage from "./explore/ExplorePage";
+
+
+
 
 interface ModuleViewProps {
   module: ModuleConfig;
@@ -15,6 +20,13 @@ export default function ModuleView({ module }: ModuleViewProps) {
   const [loading, setLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingRecord, setEditingRecord] = useState<any>(null);
+
+  if (module.id === "home") {
+    return <HomePage />;
+  }
+  if (module.id === "explore") {
+  return <ExplorePage />;
+}
 
   const loadData = async () => {
     try {

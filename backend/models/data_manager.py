@@ -20,6 +20,8 @@ class DataManager:
         file_path = self._get_file_path(module)
 
         if os.path.exists(file_path):
+            print("Loading:", file_path)
+
             df = pd.read_csv(file_path)
         else:
             df = pd.DataFrame(columns=columns)

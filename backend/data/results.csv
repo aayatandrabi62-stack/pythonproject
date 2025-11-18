@@ -1,5 +1,4 @@
-id,student_id,course_code,course_name,grade,credits,semester
-1,1,CS301,Data Structures,A,4,Fall 2023
-2,1,CS302,Operating Systems,A-,4,Fall 2023
-3,2,EE201,Circuit Theory,B+,3,Fall 2023
-4,3,BA101,Business Fundamentals,A,3,Fall 2023
+id,serial_no,programme_name,year,general_male,general_female,general_trans,ews_male,ews_female,ews_trans,sc_male,sc_female,sc_trans,st_male,st_female,st_trans,obc_male,obc_female,obc_trans,total_male,total_female,total_trans
+1,1,B.Tech CSE,2024,110,85,1,30,20,0,18,11,0,9,6,0,38,24,0,205,146,1
+2,2,B.Tech AI & DS,2024,55,42,0,17,11,0,9,6,0,7,4,0,14,9,0,102,72,0
+3,3,M.Tech CSE,2024,22,17,0,7,4,0,4,2,0,3,1,0,6,4,0,42,28,0

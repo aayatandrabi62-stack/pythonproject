@@ -1,5 +1,5 @@
-id,name,code,head,building,budget
-1,Computer Science,CS,Dr. Sarah Johnson,Tech Building A,500000
-2,Electrical Engineering,EE,Dr. Michael Chen,Engineering Block,450000
-3,Business Administration,BA,Dr. Emily Roberts,Admin Building,400000
-4,Btech,CSE,Waseem Bakshi,CSE,100000
+id,name,code,head,building,budget,accreditation,established_year,total_capacity,contact_email,contact_phone,year_2025,year_2024,year_2023,year_2022,year_2021,male,female,trans,general,ews,sc,st,obc,rba,muslim_minority,other_minority,self_finance,course_name,course_code,duration_years,eligibility,course_accreditation,intake_capacity
+1,University of Kashmir North Campus,CSE,Dr. Wasim Bakshi,Main Engineering Block,5000000,NAAC Grade A+,2002,500,info@kashmiruniversity.net,+91(194)2272096,480,460,450,450,330,300,180,2,200,70,60,30,120,10,90,40,30,B.Tech Computer Science & Engineering,CSE_BTech_101,4,"12th PCM + 45% + JEE",NAAC Grade A+,120
+2,University of Kashmir North Campus,CSE,Dr. Wasim Bakshi,Main Engineering Block,5000000,NAAC Grade A+,2002,500,info@kashmiruniversity.net,+91(194)2272096,480,460,450,450,330,300,180,2,200,70,60,30,120,10,90,40,30,B.Tech Artificial Intelligence & Data Science,AI_DS_BTech_102,4,"12th PCM + 45% + JEE",NAAC Grade A+,60
+3,University of Kashmir North Campus,CSE,Dr. Wasim Bakshi,Main Engineering Block,5000000,NAAC Grade A+,2002,500,info@kashmiruniversity.net,+91(194)2272096,480,460,450,450,330,300,180,2,200,70,60,30,120,10,90,40,30,M.Tech Computer Science & Engineering,MTCSE_501,2,"B.Tech relevant + GATE",NAAC Grade A+,24
+4,University of Kashmir North Campus,CSE,Dr. Wasim Bakshi,Main Engineering Block,5000000,NAAC Grade A+,2002,500,info@kashmiruniversity.net,+91(194)2272096,480,460,450,450,330,300,180,2,200,70,60,30,120,10,90,40,30,M.Tech Data Science,MTDS_502,2,"B.Tech relevant + GATE",NAAC Grade A+,24

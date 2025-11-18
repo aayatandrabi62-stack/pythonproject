@@ -1,5 +1,4 @@
-id,student_id,course_code,semester,year,status
-1,1,CS401,Spring,2024,Enrolled
-2,1,CS402,Spring,2024,Enrolled
-3,2,EE301,Spring,2024,Enrolled
-4,3,BA201,Spring,2024,Enrolled
+id,serial_no,programme_name,year,month,category,general_male,general_female,general_trans,ews_male,ews_female,ews_trans,sc_male,sc_female,sc_trans,st_male,st_female,st_trans,obc_male,obc_female,obc_trans,total_male,total_female,total_trans
+1,1,B.Tech CSE,2024,8,Regular,120,80,1,35,22,0,18,12,0,10,6,0,40,25,0,223,145,1
+2,2,B.Tech AI & DS,2024,8,Regular,60,40,0,18,10,0,10,6,0,8,4,0,15,10,0,111,70,0
+3,3,M.Tech CSE,2024,8,Regular,25,15,0,8,4,0,4,2,0,3,1,0,6,4,0,46,26,0

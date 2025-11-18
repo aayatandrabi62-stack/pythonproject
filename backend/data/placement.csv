@@ -1,4 +1,4 @@
-id,student_id,company,position,package,date
-1,1,Google,Software Engineer,120000,2023-12-15
-2,2,Tesla,Electrical Engineer,95000,2023-11-20
-3,4,Microsoft,Software Developer,110000,2023-12-10
+id,year,has_placement_cell,male_placed,female_placed,total_placed,median_salary
+1,2024,Yes,45,35,80,450000
+2,2023,Yes,40,30,70,420000
+3,2022,Yes,38,25,63,400000

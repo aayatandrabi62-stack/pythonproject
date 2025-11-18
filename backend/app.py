@@ -19,6 +19,5 @@ app.register_blueprint(api, url_prefix='/api')
 @app.route('/')
 def home():
     return {'message': 'University Database Management System API', 'status': 'running'}
-
 if __name__ == '__main__':
     app.run(debug=True, port=5000)

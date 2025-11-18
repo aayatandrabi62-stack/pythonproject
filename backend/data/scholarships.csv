@@ -1,4 +1,4 @@
-id,name,amount,eligibility,deadline,funded_by
-1,Merit Scholarship,5000,GPA > 3.5,2024-05-31,University Trust
-2,Need-Based Grant,3000,Financial Need,2024-06-15,Alumni Association
-3,Research Fellowship,8000,Research Publication,2024-04-30,Government
+id,scheme,category,general_male,general_female,general_trans,ews_male,ews_female,ews_trans,sc_male,sc_female,sc_trans,st_male,st_female,st_trans,obc_male,obc_female,obc_trans,total_male,total_female,total_trans
+1,Post Matric Scholarship,Central,120,95,1,40,30,0,25,18,0,12,8,0,50,35,0,247,186,1
+2,Merit-cum-Means Scholarship,State,90,70,0,28,20,0,16,12,0,10,7,0,40,28,0,184,137,0
+3,Research Fellowship Programme,University,25,18,0,8,5,0,5,3,0,3,2,0,9,6,0,50,34,0
